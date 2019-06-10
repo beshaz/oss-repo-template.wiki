@@ -1,0 +1,5 @@
+## Project Area of Interest
+
+I am still thinking about what I would like to work on for my project, however I do have an interest in apps and travel related services.  There are numerous travel apps already available, but most seem to be tailored toward a single purpose.  For example, most airlines like Southwest have an app to keep track of upcoming flights and boarding passes, and several hotel groups like Hilton have an app to book stays with them, but these apps tend to be focused on either a single company's service or a single travel related activity.
+
+To create this project, I would employ numerous APIs from several different groups to obtain information such as flight statuses and schedules, hotel locations, restaurants reservations, weather, and mapping data.  The end goal would be to create an app that could combine all of your travel data into a single app to easily keep track of your travel plans, including flights, hotel stays, restaurant reservations, appointments, and more in a simple scrollable timeline while also providing relevant information such as weather and mapping directions depending on how close your plans are.
